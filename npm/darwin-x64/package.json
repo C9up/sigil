@@ -1,6 +1,6 @@
 {
   "name": "@c9up/sigil-darwin-x64",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "The darwin-x64 native engine of @c9up/sigil, installed by it as an optional dependency.",
   "os": [
     "darwin"

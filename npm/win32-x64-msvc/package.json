@@ -1,6 +1,6 @@
 {
   "name": "@c9up/sigil-win32-x64-msvc",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "The win32-x64-msvc native engine of @c9up/sigil, installed by it as an optional dependency.",
   "os": [
     "win32"

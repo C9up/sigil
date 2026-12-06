@@ -1,6 +1,6 @@
 {
   "name": "@c9up/sigil",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "Multi-driver password hashing — argon2, bcrypt, scrypt",
   "license": "MIT",
   "type": "module",
@@ -52,11 +52,11 @@
     "@c9up/flare": "^0.1.0"
   },
   "optionalDependencies": {
-    "@c9up/sigil-linux-x64-gnu": "0.1.21",
-    "@c9up/sigil-linux-arm64-gnu": "0.1.21",
-    "@c9up/sigil-darwin-x64": "0.1.21",
-    "@c9up/sigil-darwin-arm64": "0.1.21",
-    "@c9up/sigil-win32-x64-msvc": "0.1.21"
+    "@c9up/sigil-linux-x64-gnu": "0.1.22",
+    "@c9up/sigil-linux-arm64-gnu": "0.1.22",
+    "@c9up/sigil-darwin-x64": "0.1.22",
+    "@c9up/sigil-darwin-arm64": "0.1.22",
+    "@c9up/sigil-win32-x64-msvc": "0.1.22"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.8",
