@@ -2,6 +2,7 @@
 name = "sigil-engine"
 version = "0.1.4"
 edition = "2021"
+license = "MIT"
 
 [dependencies]
 argon2 = "0.6"
