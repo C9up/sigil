@@ -93,4 +93,19 @@ describe("sigil > configure", () => {
 		// mistake a generated file must not make.
 		expect(files[0]?.content).toContain("from '@c9up/sigil'");
 	});
+
+	it("adds no variable when config/hash.ts exists", async () => {
+		const { providers, env, codemods } = fakeCodemods();
+		await configure({
+			...codemods,
+			makeUsingStub: async () => ({
+				path: "config/hash.ts",
+				contents: "",
+				status: "skipped",
+			}),
+		});
+
+		expect(providers).toEqual(["@c9up/sigil/provider"]);
+		expect(env).toEqual({});
+	});
 });

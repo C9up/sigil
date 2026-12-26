@@ -22,17 +22,20 @@ interface Codemods {
 		stubPath: string,
 		state?: Record<string, string | number | boolean>,
 		options?: { force?: boolean },
-	): Promise<{ path: string; contents: string }>;
+	): Promise<{ path: string; contents: string; status?: string }>;
 }
 
 export async function configure(codemods: Codemods): Promise<void> {
-	// The config below reads these, so they are declared here. Writing the file
-	// without them leaves an application whose config asks the environment for
-	// something nothing ever put there.
+	await codemods.addProvider("@c9up/sigil/provider");
+	const config = await codemods.makeUsingStub(stubsRoot, "config/hash.stub");
+	// A config that was already there reads its own variables. A ream that gives
+	// no status is older than the field.
+	if (config.status === "skipped") return;
+
+	// The generated config reads these, so they are declared here. Writing the
+	// file without them leaves an application whose config asks the environment
+	// for something nothing ever put there.
 	await codemods.addEnvVars({
 		HASH_DRIVER: "argon2",
 	});
-
-	await codemods.addProvider("@c9up/sigil/provider");
-	await codemods.makeUsingStub(stubsRoot, "config/hash.stub");
 }
