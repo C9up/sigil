@@ -2,7 +2,7 @@
 to: config/hash.ts
 ---
 import { defineConfig, drivers } from '@c9up/sigil'
-import env from '#start/env'
+import env from '#start/env.js'
 
 export default defineConfig({
   // argon2id unless there is a reason: it is the one that costs an attacker

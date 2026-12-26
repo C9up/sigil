@@ -132,7 +132,7 @@ Honored config keys. Every value is validated when the driver is built — at bo
 
 ```ts
 import { defineConfig, drivers } from '@c9up/sigil'
-import env from '#start/env'
+import env from '#start/env.js'
 
 export default defineConfig({
   default: 'argon2',
